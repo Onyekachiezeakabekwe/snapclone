@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  height: 100vh;
+  width: 100%;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-container {
+  height: 85%;
+  width: 75%;
+  background-color: whitesmoke;
+  display: flex;
+}
+
+.card1 {
+  height: 100%;
+  width: 33%;
+  background-color: #e28525;
+  padding: 40px;
+}
+
+.card2 {
+  height: 100%;
+  width: 34%;
+  background-color: #016972;
+  padding: 40px;
+}
+
+.card3 {
+  height: 100%;
+  width: 33%;
+  background-color: #00403f;
+  padding: 40px;
+}
+
+.logo1 {
+  background-image: url(/Images/icon-sedans.svg);
+  height: 10%;
+  width: 20%;
+  background-repeat: no-repeat;
+  /* background-position: 0%; */
+  background-size: contain;
+}
+
+.logo2 {
+  background-image: url(/Images/icon-suvs.svg);
+  height: 10%;
+  width: 20%;
+  background-repeat: no-repeat;
+  /* background-position: 0%; */
+  background-size: contain;
+}
+
+.logo3 {
+  background-image: url(/Images/icon-luxury.svg);
+  height: 10%;
+  width: 20%;
+  background-repeat: no-repeat;
+  /* background-position: 0%; */
+  background-size: contain;
+}
+
+.first-text1 {
+  height: 10%;
+  width: 50%;
+  /* background-color: white; */
+  font-size: 30px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.first-text2 {
+  height: 10%;
+  width: 50%;
+  /* background-color: white; */
+  color: white;
+  font-size: 30px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.first-text3 {
+  height: 10%;
+  width: 50%;
+  /* background-color: white; */
+  color: white;
+  font-size: 30px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.text1 span {
+  display: block;
+  line-height: 1.7;
+  color: whitesmoke;
+}
+
+.text2 span {
+  display: block;
+  line-height: 1.7;
+  color: whitesmoke;
+}
+
+.text3 span {
+  display: block;
+  line-height: 1.7;
+  color: whitesmoke;
+}
+
+.button1 {
+  height: 7%; 
+  width: 40%;
+  margin-top: 100px;
+  border-radius: 50px;
+  border: none;
+  color: #e28525;
+}
+
+.button2 {
+  height: 7%;
+  width: 40%;
+  margin-top: 100px;
+  border-radius: 50px;
+  border: none;
+  color: #016972;
+}
+
+.button3 {
+  height: 7%;
+  width: 40%;
+  margin-top: 100px;
+  border-radius: 50px;
+  border: none;
+  color: darkslategray;
+}
